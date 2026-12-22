@@ -1,0 +1,6 @@
+data/
+data-coba/
+*.pid
+*.db
+kunci.txt
+.env

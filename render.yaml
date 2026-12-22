@@ -1,0 +1,27 @@
+# Pemasangan otomatis di Render. Rahasia TIDAK ditulis di sini; Render membuatnya sendiri.
+services:
+  - type: web
+    name: mindcare
+    runtime: node
+    region: singapore
+    plan: starter            # paket berbayar, diperlukan untuk penyimpanan tetap
+    buildCommand: node --check server.js
+    startCommand: node server.js
+    healthCheckPath: /
+    disk:
+      name: data
+      mountPath: /var/data
+      sizeGB: 1
+    envVars:
+      - key: NODE_VERSION
+        value: "22"
+      - key: HOST
+        value: 0.0.0.0
+      - key: HTTPS
+        value: "1"
+      - key: IP_HEADER
+        value: cf-connecting-ip
+      - key: DATA_DIR
+        value: /var/data
+      - key: MINDCARE_KUNCI
+        generateValue: true

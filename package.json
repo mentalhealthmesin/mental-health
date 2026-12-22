@@ -1,0 +1,7 @@
+{
+  "name": "mindcare",
+  "private": true,
+  "version": "1.0.0",
+  "engines": { "node": ">=18" },
+  "scripts": { "coba": "node server.js --coba", "start": "node server.js", "uji": "node uji-keamanan.js" }
+}
