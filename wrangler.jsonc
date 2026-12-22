@@ -6,6 +6,6 @@
   "compatibility_flags": ["nodejs_compat"],
   "durable_objects": { "bindings": [{ "name": "MINDCARE", "class_name": "MindCare" }] },
   "migrations": [{ "tag": "v1", "new_sqlite_classes": ["MindCare"] }],
-  // UJI "1" menampilkan pita "Uji coba". Ganti menjadi "0" setelah layanan resmi dibuka
-  "vars": { "UJI": "1", "HAPUS_HARI": "180" }
+  // UJI "1" menampilkan pita "Uji coba", "0" menyembunyikannya
+  "vars": { "UJI": "0", "HAPUS_HARI": "180" }
 }
