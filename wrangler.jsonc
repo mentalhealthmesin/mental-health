@@ -1,0 +1,11 @@
+{
+  // Nama ini harus sama dengan nama Worker di Cloudflare
+  "name": "mental-health",
+  "main": "worker.js",
+  "compatibility_date": "2026-09-01",
+  "compatibility_flags": ["nodejs_compat"],
+  "durable_objects": { "bindings": [{ "name": "MINDCARE", "class_name": "MindCare" }] },
+  "migrations": [{ "tag": "v1", "new_sqlite_classes": ["MindCare"] }],
+  // UJI "1" menampilkan pita "Uji coba". Ganti menjadi "0" setelah layanan resmi dibuka
+  "vars": { "UJI": "1", "HAPUS_HARI": "180" }
+}
